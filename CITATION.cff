@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "If you use this software, cite FOLLICLE-TRUST and the companion manuscript."
+type: software
+title: FOLLICLE-TRUST
+version: 1.0.0
+date-released: 2026-12-07
+license: MIT
+repository-code: https://github.com/Nesma876/FOLLICLE-TRUST
+authors:
+  - family-names: Settouti
+    given-names: Nesma
+    affiliation: "LabISEN, ISEN Ouest, Caen, France"
+  - family-names: Bechar
+    given-names: Mohammed El Amine
+    affiliation: "LabISEN, ISEN Ouest, Brest, France"
+preferred-citation:
+  type: unpublished
+  title: "Beyond Segmentation Overlap: Computational Stability, Instance Fidelity and Annotation Variability in 3D Ovarian Ultrasound"
+  authors:
+    - family-names: Settouti
+      given-names: Nesma
+      affiliation: "LabISEN, ISEN Ouest, Caen, France"
+    - family-names: Bechar
+      given-names: Mohammed El Amine
+      affiliation: "LabISEN, ISEN Ouest, Brest, France"

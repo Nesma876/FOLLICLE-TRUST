@@ -1,0 +1,44 @@
+{
+  "connectivity": [
+    6,
+    18,
+    26
+  ],
+  "diameter_mm": [
+    0,
+    0.5,
+    1,
+    1.5,
+    2,
+    3
+  ],
+  "factor": [
+    1.5,
+    2
+  ],
+  "linear_thresholds": [
+    0.5,
+    0.3,
+    0.4,
+    0.6,
+    0.7
+  ],
+  "radius_mm": [
+    0.25,
+    0.5,
+    1
+  ],
+  "iou": [
+    0.5,
+    0.25,
+    0.1
+  ],
+  "crop_margin_mm": [
+    0,
+    1,
+    2
+  ],
+  "common_grid_mm": 0.2,
+  "seed": 20261120,
+  "bootstrap": 5000
+}

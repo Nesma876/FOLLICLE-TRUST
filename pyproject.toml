@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=69"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "follicle-trust"
+version = "1.0.0"
+license = "MIT"
+license-files = ["LICENSE"]
+description = "Reproducibility software for the FOLLICLE-TRUST ovarian ultrasound study"
+readme = "README.md"
+requires-python = ">=3.12,<3.13"
+dynamic = ["dependencies"]
+
+[tool.setuptools.dynamic]
+dependencies = {file = ["requirements.txt"]}
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[project.scripts]
+follicle-trust-figures = "follicle_trust.visualization:main"
+follicle-trust-usova = "follicle_trust.usova_native:main"
+follicle-trust-reader-audit = "follicle_trust.annotation_variability:main"

@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+.env
+/data/
+/outputs/
+/results/
+/private/
+/USOVA3D/
+
+build/
+*.egg-info/
+dist/
+/synthetic-figures/
+*.key
+*.local.json

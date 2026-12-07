@@ -1,0 +1,123 @@
+{
+  "schema_version": 1,
+  "cohort_description": "Synthetic plotting fixture. Numbers are illustrative.",
+  "sensitivity": {
+    "affected": [
+      2,
+      1,
+      2,
+      1,
+      0,
+      0
+    ],
+    "totals": [
+      8,
+      3,
+      3,
+      3,
+      4,
+      4
+    ]
+  },
+  "fidelity": {
+    "folliclefinder": [
+      {
+        "labels": 4,
+        "exact": [
+          4,
+          3,
+          2
+        ]
+      },
+      {
+        "labels": 5,
+        "exact": [
+          4,
+          4,
+          3
+        ]
+      },
+      {
+        "labels": 6,
+        "exact": [
+          6,
+          6,
+          5
+        ]
+      }
+    ],
+    "usova3d": [
+      {
+        "labels": 5,
+        "exact": [
+          5,
+          5,
+          5
+        ]
+      },
+      {
+        "labels": 6,
+        "exact": [
+          6,
+          6,
+          6
+        ]
+      }
+    ]
+  },
+  "stable_maps": [
+    1,
+    4,
+    4
+  ],
+  "paired": [
+    {
+      "mean_c": 1.0,
+      "mean_r": 2.0,
+      "larger": 2,
+      "ties": 0,
+      "n": 3
+    },
+    {
+      "mean_c": 0.0,
+      "mean_r": 0.5,
+      "larger": 2,
+      "ties": 2,
+      "n": 4
+    }
+  ],
+  "filtering": {
+    "diameter_mm": [
+      0,
+      1,
+      2
+    ],
+    "common": [
+      8,
+      5,
+      2
+    ],
+    "independent": [
+      8,
+      6,
+      3
+    ]
+  },
+  "resampling": {
+    "changed": {
+      "nearest": [
+        2,
+        3
+      ],
+      "linear": [
+        3,
+        5
+      ]
+    },
+    "larger_error": [
+      1,
+      2
+    ],
+    "n": 8
+  }
+}
